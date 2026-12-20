@@ -15,13 +15,13 @@ const experiences = [
       "Architected a multi-lingual, multi-tenant LMS with Time Zone support, ensuring accurate scheduling for live classes across global student bases",
       "Implemented complex database schemas with PostgreSQL and Drizzle ORM to handle tenant data isolation and subscription management",
       "Integrated secure payment gateways and managed user authentication/authorization roles (Student, Teacher, Admin)",
-      "Currently developing a 1-on-1 learning mobile application with cross-timezone synchronization for real-time booking",
+      "Built and shipped Tarsheed Tutor, a 1-on-1 learning mobile application on Google Play Store with cross-timezone synchronization for real-time booking",
     ],
     projects: [
       "Academy Suite",
       "Tarsheed Academy",
       "Uni Assist",
-      "Tarsheed One-to-One",
+      "Tarsheed Tutor",
     ],
   },
   {

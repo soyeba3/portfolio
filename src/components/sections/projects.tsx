@@ -130,7 +130,7 @@ const workProjects: WorkProject[] = [
     links: [],
   },
   {
-    title: "Tarsheed One-to-One",
+    title: "Tarsheed Tutor",
     subtitle: "Personalized Learning Mobile App",
     description:
       "A React Native mobile application for personalized one-on-one Islamic education. Features parent/child account management, subscription-based learning, progress tracking, and exam management with instructor assignment.",
@@ -143,8 +143,13 @@ const workProjects: WorkProject[] = [
       { icon: GraduationCap, text: "Exam & Progress Tracking" },
     ],
     techStack: ["React Native", "Expo", "NestJS", "PostgreSQL", "SSL Commerz"],
-    links: [],
-    comingSoon: "Coming Soon to Play Store",
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.tarsheedacademy.tutor",
+        icon: ExternalLink,
+      },
+    ],
   },
 ];
 
