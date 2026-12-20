@@ -127,13 +127,7 @@ const workProjects: WorkProject[] = [
       { icon: MessageSquare, text: "Real-time Messaging" },
     ],
     techStack: ["Next.js", "Drizzle ORM", "MySQL", "Lucia Auth"],
-    links: [
-      {
-        label: "Visit Site",
-        href: "https://dev.uniassist.info/",
-        icon: ExternalLink,
-      },
-    ],
+    links: [],
   },
   {
     title: "Tarsheed One-to-One",
