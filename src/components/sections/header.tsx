@@ -77,7 +77,7 @@ export function Header() {
                 {link.label}
               </button>
             ))}
-            <a href="/resume/Md_Soyeb_resume.pdf" download>
+            <a href="/resume/Soyeb_Chandani_Resume.pdf" download>
               <Button size="sm" className="ml-4">
                 <Download className="w-4 h-4 mr-2" />
                 Resume
@@ -116,7 +116,7 @@ export function Header() {
                   {link.label}
                 </button>
               ))}
-              <a href="/resume/Md_Soyeb_resume.pdf" download className="mt-2">
+              <a href="/resume/Soyeb_Chandani_Resume.pdf" download className="mt-2">
                 <Button className="w-full">
                   <Download className="w-4 h-4 mr-2" />
                   Download Resume
